@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Persona 5 Royal jour par jour</title>
+<meta name="claude:search" content="Guide en français de Persona 5 Royal, jour par jour, d'avril à février, avec des cases à cocher. On indique sa date, ses stats et ses rangs de confidents, et la page dit quoi rattraper et quoi faire ensuite. Chaque action indique le lieu, les réponses à choisir et les gains. Contient aussi les emplacements des confidents, les requêtes du Mémento et les dates limites. Page rouge, noire et blanche ; aussi appelé soluce, walkthrough ou checklist P5R.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121011);--ink:light-dark(#151213,#f6f1f1);--mut:light-dark(#5d5557,#b5abad);--line:light-dark(#ddd5d6,#3a3335);--soft:light-dark(#f5f1f1,#1e1a1b);--red:#d4001a;--redt:light-dark(#b80016,#ff6b78);--blk:#141112}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
+p{margin:0}
+.in{max-width:1080px;margin:auto;padding-inline:16px}
+button,select,input[type=search]{font:600 16px Barlow,"Segoe UI",sans-serif;min-height:44px;color:inherit}
+:focus-visible{outline:3px solid var(--redt);outline-offset:2px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--red);color:#fff;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;inset:0 0 0 auto;width:46%;background:var(--blk);clip-path:polygon(34% 0,100% 0,100% 100%,0 100%)}
+header .in{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding-block:26px}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:40ch;margin-top:8px}
+#go{background:#fff;color:#141112;border:0;padding:12px 18px;text-align:left;cursor:pointer;clip-path:polygon(0 0,100% 6%,97% 100%,3% 94%);min-width:240px}
+#go b{display:block;font:400 25px/1.15 Anton,Impact,sans-serif}
+#go span{font-size:14px}
+@media(max-width:640px){header::after{width:100%;top:auto;height:112px;inset:auto 0 0 0;clip-path:polygon(0 26%,100% 0,100% 100%,0 100%)}#go{width:100%}}
+nav{background:var(--blk);color:#fff}
+nav .in{display:flex;gap:4px}
+nav a{flex:none;color:#fff;text-decoration:none;padding:11px 14px;font-weight:700}
+nav a[aria-current]{background:var(--red)}
+@media(max-width:600px){nav .in{gap:0;padding-inline:8px}nav a{padding:11px 8px;font-size:15px}}
+</style>
+<header><div class="in"><div><h1>Persona 5 Royal<br>jour par jour</h1><p>Tous les confidents au rang max en une partie. Coche au fur et à mesure, ta progression est gardée.</p></div>
+<button id="go" type="button"><span>Chargement du guide</span><b>Un instant</b></button></div></header>
+<nav aria-label="Rubriques"><div class="in scroll"><a href="#ma-partie" data-v="ma-partie">Ma partie</a><a href="#avril" data-v="cal">Jour par jour</a><a href="#lieux" data-v="lieux">Où trouver</a><a href="#requetes" data-v="requetes">Requêtes</a><a href="#reperes" data-v="reperes">Bon à savoir</a></div></nav>
+<style>
+#mois{display:flex;gap:6px;padding-block:16px 10px}
+#mois button{flex:none;background:var(--soft);border:0;padding:6px 13px;cursor:pointer;line-height:1.2}
+#mois button small{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+#mois button[aria-pressed=true]{background:var(--red);color:#fff}#mois button[aria-pressed=true] small{color:#fff}
+#grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:5px}
+#grille button{border:2px solid var(--line);background:none;padding:0;cursor:pointer}
+#grille .v{color:var(--mut);border-style:dotted}
+#grille .f{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#grille .e{border-color:var(--redt)}
+.outils{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:14px;border-bottom:3px solid var(--ink)}
+.outils input[type=search]{flex:1 1 220px;border:2px solid var(--ink);background:var(--bg);padding:8px 12px;border-radius:0}
+.outils select{border:2px solid var(--line);background:var(--bg);padding:6px 8px}
+.outils label{display:flex;align-items:center;gap:8px;min-height:44px}
+.outils input[type=checkbox]{width:20px;height:20px;accent-color:var(--red)}
+#info{color:var(--mut);font-size:14px;padding-top:8px}
+.jour{display:grid;grid-template-columns:112px minmax(0,1fr);gap:0 24px;padding-block:22px;border-bottom:1px solid var(--line);scroll-margin-top:8px}
+.jour h2{font-size:21px}.jour h2 b{display:block;font-weight:400;font-size:52px;line-height:1;color:var(--redt)}
+.jour .pc{font-size:14px;color:var(--mut);margin-top:6px}
+.jour .tout{background:none;border:0;text-decoration:underline;padding:0;font-size:14px;cursor:pointer;color:var(--mut)}
+  .jour.v{padding-block:9px;align-items:center}.jour.v h2{font-size:17px}.jour.v h2 b{display:inline;font-size:24px;margin-right:6px}
+.vide{color:var(--mut);align-self:center}
+h3{font-size:19px;margin:4px 0 4px}.bloc+.bloc h3{margin-top:18px}
+.pluie{font:600 14px Barlow,sans-serif;background:#1c5fa8;color:#fff;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.t{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 10px;padding-block:9px}
+.t>input{width:26px;height:26px;margin:0;accent-color:var(--red);cursor:pointer}
+.t>i{width:8px;height:8px;background:var(--mut);margin:9px;transform:rotate(45deg)}
+.t label{font-weight:700;font-size:17px;cursor:pointer;display:inline}
+.t.ok label{text-decoration:line-through;color:var(--mut)}
+.t.ok .plus{display:none}
+.ou{color:var(--mut)}.ou::before{content:"Où : ";font-weight:700}
+.note{font-size:15px}
+.tag{font-size:14px;font-weight:600;border:1.5px solid currentColor;padding:0 6px;margin-left:6px;white-space:nowrap;color:var(--mut)}
+.tag.r{color:var(--redt)}
+.g{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:4px}
+.g span{background:var(--soft);padding:1px 8px;font-size:14.5px;font-weight:600}
+.g .l{background:var(--red);color:#fff}.g .u{background:var(--ink);color:var(--bg)}
+.req{font-size:15px;margin:0;padding-left:18px}
+.dlg{margin:8px 0 2px;padding:0;list-style:none;background:var(--soft)}
+.dlg li{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:0 10px;padding:6px 10px;border-top:2px solid var(--bg)}
+.dlg b{color:var(--redt)}.dlg em{font-style:normal;color:var(--mut);font-size:14px;display:block}
+.dlg .pt{font-weight:700}
+.dlg .x{color:var(--mut)}
+.pts{font-size:14.5px;color:var(--mut);margin-top:4px}
+@media(max-width:600px){.jour{grid-template-columns:1fr}.jour h2 b{display:inline;font-size:36px;margin-right:8px}.jour>div:first-child{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;margin-bottom:8px}.jour .pc{margin:0}.dlg li{grid-template-columns:78px minmax(0,1fr) auto}}
+</style>
+<main>
+<style>
+#v-ma-partie{padding-block:26px}
+#v-ma-partie h2{font-size:32px;margin:0 0 6px}#v-ma-partie section{margin-top:38px}
+.intro{max-width:66ch;margin-bottom:14px}
+.ch{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin-block:10px 20px}
+.ch label{display:grid;gap:2px;font-weight:700}
+.ch select{border:2px solid var(--ink);background:var(--bg);padding:6px 10px}
+.bt{border:0;background:var(--red);color:#fff;padding:9px 18px;cursor:pointer;font-weight:700}
+.bt.b{background:none;color:inherit;border:2px solid var(--ink)}
+.niv{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:4px 26px;margin-block:8px 20px}
+.niv>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border-bottom:1px solid var(--line);padding-block:4px}
+.niv small{display:block;font-size:14px;color:var(--mut);font-weight:500;line-height:1.25}
+.pas{display:flex;align-items:center}.pas button{width:44px;border:2px solid var(--line);background:none;cursor:pointer;font-size:20px;line-height:1}
+.pas output{width:38px;text-align:center;font:400 22px Anton,Impact,sans-serif}
+.bilan{background:var(--soft);padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center}
+.bilan b{font:400 26px/1.1 Anton,Impact,sans-serif;display:block}
+.bilan .act{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.pr{border-top:1px solid var(--line);padding-block:12px}
+.pr .h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}.pr .h strong{font-size:18px}
+.pr .h .gg{margin-left:auto}
+.pr .al{color:var(--redt);font-weight:700}
+.pr summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;text-decoration:underline}
+.pr .et{margin:0 0 12px}
+.lien{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;font-weight:600}
+.et2{font-size:14px;font-weight:700;margin-left:6px;padding:0 7px;background:var(--ink);color:var(--bg)}
+.et2.no{background:none;color:var(--redt);border:1.5px solid}
+</style>
+<section id="v-ma-partie" class="in" hidden><div id="partie"><p class="intro">Chargement…</p></div></section>
+<section id="v-cal" class="in">
+<div id="mois" class="scroll" role="group" aria-label="Mois"></div>
+<div id="grille" aria-label="Jours du mois"></div>
+<div class="outils"><input type="search" id="cherche" placeholder="Chercher : Ryuji, fleuriste, examen…" aria-label="Chercher dans tout le guide">
+<label for="rom">Liens rang 9 <select id="rom"><option value="">Romance et amitié</option><option value="r">Romance</option><option value="a">Amitié</option></select></label>
+<label for="cache"><input type="checkbox" id="cache"> Masquer ce qui est fait</label></div>
+<p id="info" role="status"></p>
+<div id="jours"></div>
+</section>
+<style>
+.fiche{padding-block:28px}.fiche h2{font-size:34px;margin-bottom:6px}.fiche h2:not(:first-child){margin-top:40px}
+.fiche>p{max-width:68ch;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th{text-align:left;background:var(--blk);color:#fff;padding:8px 10px}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700}
+td em{display:block;font-style:normal;font-weight:500;color:var(--mut);font-size:14px}
+.regles{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px 32px;margin:0}
+.regles b{display:block;font:400 20px/1.2 Anton,Impact,sans-serif;margin-bottom:4px}
+.date b{color:var(--redt);font-size:30px}
+#raz{border:2px solid var(--redt);background:none;padding:8px 16px;cursor:pointer;color:var(--redt)}
+footer{background:var(--blk);color:#fff;margin-top:36px;padding-block:22px;font-size:15px}footer a{color:#fff}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-weight:500}.stack td:empty{display:none}}
+</style>
+<section id="v-lieux" class="in fiche" hidden>
+<h2>Les confidents</h2><p>Les jours sont ceux où ils sont le plus souvent là. En cas de doute, suis la date du guide.</p>
+<table class="stack" id="tconf"></table>
+<h2>Les activités</h2><p>Où aller pour monter tes stats et ce que ça rapporte.</p>
+<table class="stack" id="tact"></table>
+</section>
+<section id="v-requetes" class="in fiche" hidden>
+<h2>Les 33 requêtes du Mémento</h2><p>Le guide regroupe presque tout sur cinq visites : 5 juillet, 6 septembre, 8 novembre, 22 décembre et 28 janvier. Chaque cible attend à l'étage indiqué. Les titres français sont traduits par mes soins, le titre anglais est dessous.</p>
+<table class="stack" id="treq"></table>
+</section>
+<section id="v-reperes" class="in fiche" hidden>
+<h2>Dates à ne pas rater</h2>
+<ul class="regles date">
+<li><b>13 novembre</b>Yoshida (Soleil) au rang 10. Il n'est là que le dimanche soir, jamais sous la pluie.</li>
+<li><b>18 novembre</b>Maruki (Conseiller) au rang 9. Indispensable pour le troisième trimestre.</li>
+<li><b>20 novembre</b>Akechi (Justice) au rang 8. Ce jour-là, refuse le marché de Sae.</li>
+<li><b>23 décembre</b>Kasumi (Foi) au rang 5 avant cette date, sinon ses rangs 6 à 10 sont perdus.</li>
+<li><b>24 décembre</b>Refuse le marché proposé, sinon le jeu s'arrête là.</li>
+<li><b>2 février</b>Refuse le marché de Maruki pour finir le vrai scénario.</li>
+</ul>
+<h2>Comment lire le guide</h2>
+<ul class="regles">
+<li><b>Ma partie</b>Les rangs « guide » sont ceux atteints la veille au soir en suivant tout à la lettre. Les disponibilités viennent du guide source et peuvent varier d'un jour ou deux.</li>
+<li><b>Les réponses</b>« Choix 2 » veut dire la deuxième ligne à l'écran. Fie-toi au numéro : la phrase française est ma traduction, celle du jeu peut être différente. La phrase anglaise est écrite dessous.</li>
+<li><b>Les points</b>Les gains (+7, +15, +22…) supposent que tu as sur toi un persona du même arcane que le confident. Sans lui, tu gagnes moins et le calendrier se décale.</li>
+<li><b>Les examens</b>Finir premier aux examens augmente les points des confidents du lycée : ×1,2 après juillet, ×1,5 après octobre.</li>
+<li><b>Romance ou amitié</b>Au rang 9, deux versions sont proposées pour les personnages concernés. Fais l'une ou l'autre. Cocher une des deux suffit.</li>
+<li><b>Bonus avec recharge</b>Sauvegarde, regarde l'événement, puis recharge ta partie. Si tu le gardes, tu perds un jour.</li>
+<li><b>Mots croisés</b>Les solutions sont celles de la version anglaise, avec le sens en français. La grille française peut attendre un autre mot.</li>
+</ul>
+<h2>Paliers des stats</h2><p>Points à cumuler pour atteindre chaque niveau. Une note affichée vaut 2 points, deux notes 3 ou 4, trois notes 5 ou plus.</p>
+<table><thead><tr><th>Stat</th><th>Niv. 2</th><th>Niv. 3</th><th>Niv. 4</th><th>Niv. 5</th></tr></thead><tbody><tr><td>Connaissance</td><td>34</td><td>82</td><td>126</td><td>192</td></tr><tr><td>Courage</td><td>11</td><td>38</td><td>68</td><td>113</td></tr><tr><td>Dextérité</td><td>12</td><td>34</td><td>60</td><td>87</td></tr><tr><td>Gentillesse</td><td>14</td><td>47</td><td>94</td><td>136</td></tr><tr><td>Charme</td><td>6</td><td>52</td><td>92</td><td>132</td></tr></tbody></table>
+<h2>Recommencer à zéro</h2><p>Pour une nouvelle partie : efface toutes les cases cochées et l'état de ta partie.</p>
+<button id="raz" type="button">Effacer ma progression</button>
+</section>
+</main>
+<footer><div class="in">Adapté et traduit du guide « All Confidant Events Walkthrough » de <a href="https://aqiu384.github.io/megaten-database/p5r/ace-walkthrough">aqiu384</a>. Réponses de cours en français : <a href="https://www.alucare.fr/persona-5-royal-toutes-les-reponses-de-la-salle-de-classe/">Alucare</a>. Faiblesses des cibles : <a href="https://samurai-gamers.com/persona-5/mission-list/">Samurai Gamers</a>. Attention, le guide révèle des éléments de l'histoire.</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const CONF=[["Akechi","Justice","Kichijoji, devant le Penguin Sniper","Soir","Mercredi, samedi"],["Ann","Amoureux","Lycée : salle 2-D. Dimanche et vacances : galerie souterraine de Shibuya","Journée","Mardi, mercredi, vendredi, dimanche"],["Caroline et Justine","Force","Entrée de la Chambre de velours","Quand tu veux","Tous"],["Chihaya","Fortune","Shinjuku, stand de voyance","Soir","Mardi, jeudi, samedi. Absente s'il pleut ou s'il fait froid"],["Futaba","Ermite","Yongen-Jaya, devant le Leblanc","Journée","Mercredi, jeudi, samedi, dimanche. Jamais sous la pluie"],["Haru","Impératrice","Lycée Shujin, toit","Journée","Surtout en semaine. Jamais sous la pluie"],["Hifumi","Étoile","Kanda, église","Soir","Lundi, mercredi, samedi"],["Igor","Fou","Histoire","Automatique",""],["Iwai","Pendu","Shibuya, boutique airsoft de Central Street","Soir","Week-ends et jours fériés surtout"],["Kasumi","Foi","Kichijoji, près de l'entrée","Journée","Mercredi, jeudi ; en semaine à partir du 13/01. Priorité dès qu'elle est là"],["Kawakami","Tempérance","Téléphone jaune du Leblanc","Soir","Vendredi, samedi"],["Makoto","Prêtresse","Lycée : salle du conseil des élèves. Dimanche et vacances : portail du lycée. Après le 26/11 : quai d'Aoyama-Itchome","Journée","Mardi, jeudi, samedi, dimanche"],["Maruki","Conseiller","Lycée, bâtiment annexe, rez-de-chaussée, infirmerie","Journée","Lundi, vendredi, jours de cours"],["Mishima","Lune","Shibuya Central Street, puis Shinjuku, puis Akihabara une fois ouverts","Soir","Tous, sauf les 3 jours après un rang"],["Morgana","Magicien","Histoire","Automatique",""],["Ohya","Diable","Shinjuku, bar Crossroads","Soir","Lundi, mardi, jeudi, vendredi"],["Ryuji","Chariot","Lycée : couloir devant la 2-D. Dimanche et vacances : salle d'arcade de Shibuya","Journée","Mardi, mercredi, vendredi, samedi"],["Sae","Jugement","Histoire","Automatique",""],["Shinya","Tour","Akihabara, salle d'arcade","Journée","Lundi, mardi, jeudi, samedi"],["Sojiro","Hiérophante","Café Leblanc","Soir","Lundi, mardi, jeudi"],["Takemi","Mort","Yongen-Jaya, clinique Takemi","Journée","Tous, sauf les 3 jours après un rang"],["Yoshida","Soleil","Shibuya, place devant la gare","Soir","Dimanche, jamais sous la pluie"],["Yusuke","Empereur","Shibuya, passage souterrain de la gare","Journée","Lundi, mardi, vendredi, dimanche"]];
+const ACT=[["Fabriquer des outils","Ta chambre, bureau","Quand tu veux","Dextérité +3, parfois +5"],["Plante en pot","Ta chambre","Tous les 16 jours, sans perdre de temps","Gentillesse +3 (Bio Nutrients) ou +5 (Mega Fertilizer)"],["Mots croisés","Leblanc, table du fond","Certains soirs, sans perdre de temps","Connaissance +2"],["Étudier","Leblanc, table du milieu","Soir","Connaissance +3, +5 s'il pleut"],["Quiz télé","Leblanc, télé du bas","Certains soirs, sans perdre de temps","Connaissance +2"],["Bains publics","Yongen-Jaya, en face du Leblanc","Soir","Charme +3, +5 le dimanche ; Courage +2 s'il pleut"],["Aojiru","Shibuya, passage souterrain","Dimanche, sans perdre de temps","+2 dans une stat, à tour de rôle"],["Diner","Shibuya, Central Street","Quand tu veux","Connaissance +2, plus une stat selon le plat"],["Supérette Triple Seven (job)","Shibuya, Central Street","Journée","Charme +3, bonus les jours en 7"],["Fleuriste Rafflesia (job)","Shibuya, galerie souterraine","Journée","Gentillesse +3, bonus si le bouquet plaît"],["Beef bowl (job)","Shibuya, Central Street","Soir","Dextérité +3, bonus un service sur deux"],["Bar Crossroads (job)","Shinjuku","Soir","Stat bonus le dimanche selon le client"],["Big Bang Challenge","Shibuya, Big Bang Burger","Quand tu veux","Toutes les stats sauf Gentillesse"],["Cinéma","Shibuya, Shinjuku, Yongen-Jaya","Quand tu veux","+5 dans une stat, à la première séance"],["Maid café","Akihabara","Quand tu veux","Charme +3, plus Gentillesse ou Courage"],["Fléchettes et billard","Kichijoji, Penguin Sniper","Quand tu veux","Rang de Relais ; rang technique de l'équipe"],["Voyance de Chihaya","Shinjuku, stand de voyance","À partir de Chihaya rang 1","Gains de stats augmentés ou points de confident"],["Échanges de l'homme masqué","Kichijoji, ruelle","Certains soirs","Armes et objets rares"]];
+const REQ=[["Gare à l'ex collant","Beware the Clingy Ex-boyfriend","Nakanohara (Obariyon)","Qimranut 1","Foudre, Confusion","Histoire, 7/05","7/05"],
+["Un harceleur qui aboie et qui mord","The Bark and Bite of a Bully","Takanashi (Jack Frost)","Aiyatsbus 2","Confusion","Message de Mishima dès le 9/05","5/07"],
+["Une raison de vivre pour les anciens","An Elderly's Meaning of Life","Ono (Koropokkuru)","Aiyatsbus 3","Feu","Dès le 5/06 : écoute les gens dans les ruelles à bars de Kichijoji, le soir","5/07"],
+["Celui qui harcèle les harceleurs","One Who Bullies Bullies","Sakoda (Black Frost)","Aiyatsbus 5","Sacré","Lune rang 3 + « Bark and Bite » terminée : écoute au portail de Shujin un jour de cours","6/09"],
+["Si les chats disparaissaient de la ville","If Cats Disappeared from the City","Aino (Nekomata)","Aiyatsbus 6","Vent","Lendemain du Palais du Musée : enquête dans les rues de Yongen-Jaya, en journée. Se finit par une négociation","5/07"],
+["Le sadisme n'est qu'une preuve d'amour","Sadism Is Just a Sign of Love","Shimizu (Yaksini)","Aiyatsbus 7","Feu, Sacré","Message dès le 6/06","5/07"],
+["Mi-temps, plein enfer","Part-time Job, Full-time Hell","Odo (Setanta)","Chemdah 1","Confusion","Lune (Mishima) rang 4","6/09"],
+["Mauvaise médecine","Bad Medicine","Oyamada (Thoth)","Chemdah 2","Confusion","Mort (Takemi), après le rang 7","6/09"],
+["Mettre fin aux abus du petit ami","Ending the Boyfriend's Abuse","Uchimura (Fuu-Ki)","Chemdah 3","Psy, Confusion","Fortune (Chihaya), avant le rang 1","5/07"],
+["Voleurs fantômes contre cambrioleurs","Phantom Thieves VS Burglary Ring","Makigami (Mithras)","Chemdah 4","Malédiction, Confusion ; ses Onmoraki : Glace, Sacré","Message dès le 18/06","5/07"],
+["Une prof-domestique à la peine","A Teacher Maid to Suffer","M. et Mme Takase (Oberon et Titania)","Chemdah 7","Titania : Feu ; Oberon : Psy, Confusion","Tempérance (Kawakami), après le rang 8","5/07"],
+["La cyberharceleuse au cœur brisé","The Lovesick Cyberstalking Girl","Mogami (Bugbear)","Chemdah 8","Aucune","Message dès le 10/07","6/09"],
+["Justice pour les chats","Calling for Justice for Cats","Tsuboi (Pisaca)","Kaitul 1","Feu, Sacré","Dès le 4/08 : 3e service à la supérette de Shibuya","6/09"],
+["Démasquer la voyante !","Debunking the Psychic!","Fukurai (Baphomet)","Kaitul 3","Glace, Sacré","Fortune (Chihaya), après le rang 7","6/09"],
+["Marché louche dans l'ombre","Shady Deal in the Shadows","Tsuda (Belphegor)","Kaitul 4","Aucune","Pendu (Iwai), après le rang 7","8/11"],
+["Qui agresse les passants ?","Who's Been Assaulting People?","Naguri (Kin-Ki)","Kaitul 5","Confusion","Dès le 3/08 : 3e service chez la fleuriste de Shibuya","6/09"],
+["Nous ne sommes pas vos esclaves","We Aren't Just Your Slaves","Kishi (Kumbhanda)","Kaitul 8","Sacré","Dès le 2/08 : 2e service au bar Crossroads","6/09"],
+["Pour la vérité dans le journalisme","Fighting for Truth of Journalism","Honjo (Take-Minakata)","Kaitul 9","Vent","Diable (Ohya), après le rang 7","8/11"],
+["Qui fait la loi à Yongen-Jaya ?","Who's Muscling in Yongen-Jaya?","Jochi (Ippon-Datara)","Kaitul 10","Foudre, Confusion","Dès le 29/08. Débloque le cinéma de Yongen-Jaya","6/09"],
+["L'homme aux mille visages et mille dettes","Man of Many Faces and Debts","Akitsu (Legion)","Akzeriyyuth 3","Foudre, Confusion","Lune (Mishima) rang 8","8/11"],
+["Les gagnants ne trichent pas","Winners Don't Use Cheats","Nejima (Ose)","Akzeriyyuth 5","Coup à terre au pistolet (Down Shot) uniquement","Dès le 4/09 : enquête à la salle d'arcade de Shibuya, en journée. Première tentative perdue d'avance : elle sert à débloquer Shinya (Tour)","8/11"],
+["L'oncle cupide","The Money-grubbing Uncle","Isshiki (Girimehkala)","Adyeshach","Confusion","Hiérophante (Sojiro), après le rang 8. Mission en solo","7/10"],
+["Voler la vedette à la mère","Upstaging the Stage Mother","Mme Togo (Lilim)","Akzeriyyuth 6","Sacré","Étoile (Hifumi), après le rang 7","8/11"],
+["Le tueur qui nettoie les ordures","The Killer Who Cleans Up Trash","Kiritani (Rakshasa)","Akzeriyyuth 12","Aucune","Message dès le 14/10","8/11"],
+["Une fille pour gagne-pain","Daughter's Just a Meal Ticket","M. et Mme Magario (Incubus et Succubus)","Adyeshach 3","Incubus : Feu ; Succubus : Glace ; les deux : Confusion","Ermite (Futaba) rang 7","8/11"],
+["L'agressivité d'une mère","A Mother's Aggression","Mme Oda (Dakini)","Adyeshach 11","Feu","Tour (Shinya) rang 8","8/11"],
+["Escroquer les vieux, c'est minable","Swindling Old Folk is Pretty Low","Wakasa (Chernobog)","Adyeshach 13","Confusion","Message dès le 25/11","22/12"],
+["La ballade du tombeur","Lady-Killer's Ballad","Arihara (Tam Lin)","Sheriruth 8","Aucune. Il peut hypnotiser les équipières","Message dès le 10/12","22/12"],
+["Le grand patron du show-business","The Head Honcho in Showbiz","Asakura (Mara)","Sheriruth 14","Nucléaire","Lendemain du Palais du Paquebot","22/12"],
+["Un petit appel à l'aide","A Small Cry for Help","Kagami (Rangda)","Da'at 3","Sacré","Message dès le 13/01","28/01"],
+["Ô ma jeune sœur, je pleure pour toi","O My Young Sister, I Cry For You","Minamoto (Yoshitsune)","Da'at 7","Aucune","Message dès le 14/01","28/01"],
+["Une idole et une licorne","An Idol and a Unicorn","Fuwa (Unicorn)","Da'at 13","Malédiction","Enquête à Akihabara près du magasin d'outils, en journée, 2 jours après la voie sécurisée au Laboratoire. Se finit par une négociation","28/01"],
+["Le spectacle du faux-homme","Fake-Man Show","Amasaki (Macabre)","Da'at 15","Sacré","Enquête dans la rue commerçante de Kichijoji, en journée, le lendemain de la voie sécurisée au Laboratoire","28/01"]];
+const tab=(id,h,rows)=>{$(id).innerHTML='<thead><tr>'+h.map(x=>`<th>${x}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')+'</tr>').join('')+'</tbody>'};
+tab('#tconf',['Qui','Arcane','Où','Quand','Jours'],CONF.map(r=>r.map(E)));
+tab('#tact',['Activité','Où','Quand','Gains'],ACT.map(r=>r.map(E)));
+tab('#treq',['Requête','Cible','Étage','Faiblesses','Comment l\'obtenir','Le guide la fait le'],REQ.map(r=>[E(r[0])+`<em>${E(r[1])}</em>`,...r.slice(2).map(E)]));
+
+const MOIS=[['4','avril','Avril'],['5','mai','Mai'],['6','juin','Juin'],['7','juillet','Juillet'],['8','aout','Août'],['9','septembre','Septembre'],['10','octobre','Octobre'],['11','novembre','Novembre'],['12','decembre','Décembre'],['1','janvier','Janvier'],['2','fevrier','Février']];
+const SLOT={t:'Dans le train',c:'En cours',j:'En journée',s:'Le soir'};
+let D=[],mois='4',etat={},sale={},pret=false,dbc=null;
+const lire=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},ecrire=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+etat=lire('p5r-coches',{});sale=lire('p5r-attente',{});
+$('#rom').value=lire('p5r-rom','');$('#cache').checked=lire('p5r-cache',false);
+const cle=d=>'j'+d.replace('/','-'),fait=(d,i)=>(etat[cle(d)]||[]).includes(i);
+const unites=d=>{const m=new Map();for(const x of d.x){if(x.info)continue;const k=x.alt||x.i;m.set(k,(m.get(k)||false)||fait(d.d,x.i))}return [...m.values()]};
+const compte=ds=>{let a=0,b=0;for(const d of ds)for(const v of unites(d)){b++;if(v)a++}return[a,b]};
+const duMois=m=>D.filter(d=>d.d.split('/')[0]===m);
+const premier=()=>D.find(d=>unites(d).some(v=>!v));
+const montre=x=>!(x.rom&&$('#rom').value&&x.rom!==$('#rom').value);
+
+const dlg=c=>{let n=0,h='',i=0;while(i<c.length){const x=c[i];if(x[0]==='a'){let k=1;while(c[i+k]&&c[i+k][0]==='a')k++;h+=`<li class="x"><span>Libre${k>1?' ×'+k:''}</span><span>${k>1?`Les ${k} questions suivantes : réponds ce que tu veux`:'Réponds ce que tu veux'}</span><span></span></li>`;i+=k;continue}
+ if(x[0]==='i'){h+=`<li><b>À faire</b><span>${E(x[1])}</span><span class="pt">${x[2]?'+'+x[2]:''}</span></li>`;i++;continue}
+ h+=`<li><b>${x[0]==='p'?'Tél. : ':''}Choix ${x[1]}</b><span>${E(x[2])}${x[6]?' <strong>(réponse importante)</strong>':''}${x[5]?` <span class="tag">${E(x[5])}</span>`:''}<em>${E(x[3])}</em></span><span class="pt">${x[4]?'+'+x[4]:''}</span></li>`;i++}return `<ul class="dlg">${h}</ul>`};
+const tache=(d,x)=>{const ok=fait(d.d,x.i),id='c-'+cle(d.d)+'-'+x.i;let p='';
+ if(x.w)p+=`<p class="${x.auto||x.info?'note':'ou'}">${E(x.w)}</p>`;
+ if(x.q)p+=x.q.map(q=>`<p><b>${E(q[0])}</b>${q[1]&&q[1]!==q[0]?` <span class="note">(${E(q[1])})</span>`:''}</p>`).join('');
+ if(x.opt===2)p+='<p class="note">Bonus : sauvegarde avant, regarde l\'événement, puis recharge.</p>';
+ if(x.n)p+=`<p class="note">${E(x.n)}</p>`;
+ if(x.req)p+=`<p class="note"><b>Conditions</b></p><ul class="req">${x.req.map(r=>`<li>${E(r)}</li>`).join('')}</ul>`;
+ if(x.rq)p+=`<ul class="dlg">${x.rq.map(r=>`<li><b>${E(r[2])}</b><span>${E(r[0])}<em>Cible : ${E(r[1])}. ${/^Tente/.test(r[3])?E(r[3]):'Faiblesse : '+E(r[3])}</em></span><span></span></li>`).join('')}</ul>`;
+ if(x.c)p+=dlg(x.c);
+ if(x.p)p+=`<p class="pts">${x.p[0]} points gagnés ici, ${x.p[1]?x.p[1]+' nécessaires pour ce rang (le surplus des fois d\'avant compte)':'aucun minimum demandé'}.</p>`;
+ if(x.g)p+=`<div class="g">${x.g.map(g=>`<span class="${g[0]}">${E(g[1])}</span>`).join('')}</div>`;
+ return `<div class="t${ok?' ok':''}">${x.info?'<i></i>':`<input type="checkbox" id="${id}" data-d="${d.d}" data-i="${x.i}"${ok?' checked':''}>`}<div><label${x.info?'':` for="${id}"`}>${E(x.t)}</label>${x.a?`<span class="tag">${E(x.a)}</span>`:''}${x.rom?`<span class="tag r">${x.rom==='r'?'Romance':'Amitié'}</span>`:''}${x.opt?'<span class="tag">Facultatif</span>':''}${statut(x)}<div class="plus">${p}</div></div></div>`};
+const statut=x=>{if(!P||!x.cf||x.auto||!(x.cf in P.rg))return '';const r=P.rg[x.cf],k=Math.floor(x.rk);if(x.rk===k?r>=k:r>k)return '<span class="et2">Déjà fait</span>';if(x.rk===k&&r<k-1)return `<span class="et2 no">Pas encore : il faut d'abord le rang ${k-1}</span>`;return ''};
+const jour=(d,filtre)=>{const [a,b]=compte([d]),xs=d.x.filter(x=>montre(x)&&(!filtre||filtre(x,d))&&!($('#cache').checked&&fait(d.d,x.i)));
+ if(!xs.length&&(filtre||($('#cache').checked&&(b===0||a===b))))return '';
+ const [j,n,m]=d.l.split(' ');let h='';
+ for(const s of 'tcjs'){const y=xs.filter(x=>x.s===s);if(y.length)h+=`<div class="bloc"><h3>${SLOT[s]}${(d.r||[]).includes(s)?'<span class="pluie">Pluie</span>':''}</h3>${y.map(x=>tache(d,x)).join('')}</div>`}
+ return `<article class="jour${b?'':d.x.length?'':' v'}" id="${cle(d.d)}"><div><h2><b>${n}</b>${j} ${filtre?m:''}</h2>${b?`<p class="pc">${a} sur ${b}</p><button class="tout" type="button" data-tout="${d.d}">${a===b?'Tout décocher':'Tout cocher'}</button>`:''}</div><div>${h||'<p class="vide">Rien à faire, l\'histoire avance toute seule.</p>'}</div></article>`};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function tete(){$('#mois').innerHTML=MOIS.map(([k,,l])=>{const[a,b]=compte(duMois(k));return `<button type="button" data-m="${k}" aria-pressed="${k===mois}">${l}<small>${a}/${b}</small></button>`}).join('');
+ const p=premier();$('#grille').innerHTML=duMois(mois).map(d=>{const[a,b]=compte([d]);return `<button type="button" data-j="${d.d}" class="${b===0?'v':a===b?'f':(P?P.d:p&&p.d)===d.d?'e':''}" aria-label="${d.l}, ${b?a+' sur '+b:'rien à faire'}">${+d.d.split('/')[1]}</button>`}).join('');
+ const[a,b]=compte(D);$('#go').innerHTML=P?`<span>Tu en es au</span><b>${E(leJour().l)}</b><span>Voir la journée</span>`:p?`<span>${a?'Reprendre au':'Commencer au'}</span><b>${E(p.l)}</b><span>${a} sur ${b} cochés</span>`:'<span>Guide terminé</span><b>Tout est coché</b>'}
+function rendre(){if(!pret)return;tete();const q=norm($('#cherche').value.trim());
+ if(q){let n=0;const h=[];for(const d of D){const s=jour(d,x=>norm(JSON.stringify(x)+' '+d.l).includes(q));if(s){n++;if(h.length<40)h.push(s)}}$('#info').textContent=n?`${n} jour${n>1?'s':''} trouvé${n>1?'s':''}${n>40?', les 40 premiers sont affichés':''}`:'Aucun résultat. Essaie un prénom, un lieu ou un objet.';$('#jours').innerHTML=h.join('')}
+ else{const h=duMois(mois).map(d=>jour(d)).join('');$('#info').textContent=h?'':'Tout est fait ce mois-ci.';$('#jours').innerHTML=h}}
+const aller=d=>{$('#cherche').value='';mois=d.split('/')[0];const h='#'+MOIS.find(m=>m[0]===mois)[1];if(location.hash!==h)history.replaceState(null,'',h);vue();rendre();const e=document.getElementById(cle(d));if(e)e.scrollIntoView({block:'start'});};
+function vue(){const h=location.hash.slice(1),v=['ma-partie','lieux','requetes','reperes'].includes(h)?h:h?'cal':'ma-partie',m=MOIS.find(x=>x[1]===h);if(m)mois=m[0];
+ for(const s of['ma-partie','cal','lieux','requetes','reperes'])$('#v-'+s).hidden=s!==v;
+ for(const a of document.querySelectorAll('nav a')){a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}
+ if(v==='ma-partie')partieRendre();
+ document.querySelector('nav a[data-v=cal]').href='#'+MOIS.find(x=>x[0]===mois)[1]}
+addEventListener('hashchange',()=>{vue();rendre()});
+
+// Sauvegarde : ce navigateur d'abord, puis le compte de la personne
+let enCours=false;
+async function pousser(){if(!dbc||enCours)return;enCours=true;try{let k;while(k=Object.keys(sale)[0]){const v=[...(etat[k]||[])],t=sale[k];await dbc.doc(k).set({f:v});if(sale[k]===t)delete sale[k];ecrire('p5r-attente',sale)}}catch{setTimeout(pousser,15000)}finally{enCours=false}}
+let compteur=1;
+function noter(d,liste){garder(cle(d),liste)}
+function garder(k,liste){etat[k]=liste;sale[k]=Date.now()+'-'+compteur++;ecrire('p5r-coches',etat);ecrire('p5r-attente',sale);pousser()}
+$('#jours').addEventListener('change',e=>{const c=e.target;if(!c.dataset.i)return;const l=(etat[cle(c.dataset.d)]||[]).filter(i=>i!==c.dataset.i);if(c.checked)l.push(c.dataset.i);noter(c.dataset.d,l);rangDepuis(c.dataset.d,c.dataset.i,c.checked);maj(c.dataset.d)});
+function maj(d){tete();const o=D.find(x=>x.d===d),el=document.getElementById(cle(d));if(!el)return;const[a,b]=compte([o]);const p=el.querySelector('.pc');if(p)p.textContent=`${a} sur ${b}`;const t=el.querySelector('.tout');if(t)t.textContent=a===b?'Tout décocher':'Tout cocher';
+ for(const c of el.querySelectorAll('input[data-i]')){c.checked=fait(d,c.dataset.i);c.closest('.t').classList.toggle('ok',c.checked)}}
+$('#jours').addEventListener('click',e=>{const d=e.target.dataset.tout;if(!d)return;const o=D.find(x=>x.d===d),[a,b]=compte([o]);noter(d,a===b?[]:o.x.filter(x=>!x.info&&montre(x)).map(x=>x.i));if(a!==b)o.x.filter(montre).forEach(x=>rangDepuis(d,x.i,true));maj(d)});
+$('#mois').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;$('#cherche').value='';location.hash=MOIS.find(m=>m[0]===b.dataset.m)[1]===location.hash.slice(1)?location.hash:MOIS.find(m=>m[0]===b.dataset.m)[1];mois=b.dataset.m;vue();rendre()});
+$('#grille').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){if($('#cache').checked&&!document.getElementById(cle(b.dataset.j))){$('#cache').checked=false;ecrire('p5r-cache',false)}aller(b.dataset.j)}});
+$('#go').addEventListener('click',()=>{const p=P?leJour():premier();if(p)aller(p.d)});
+let tq;$('#cherche').addEventListener('input',()=>{clearTimeout(tq);tq=setTimeout(rendre,180)});
+$('#rom').addEventListener('change',()=>{ecrire('p5r-rom',$('#rom').value);rendre()});
+$('#cache').addEventListener('change',()=>{ecrire('p5r-cache',$('#cache').checked);rendre()});
+let sur=0;$('#raz').addEventListener('click',()=>{const b=$('#raz');if(!sur){sur=1;b.textContent='Appuie encore pour tout effacer';setTimeout(()=>{sur=0;b.textContent='Effacer ma progression'},5000);return}
+ sur=0;for(const d of D)if((etat[cle(d.d)]||[]).length)noter(d.d,[]);if(P){garder('partie',[]);P=null;edite=false}b.textContent='Progression effacée';rendre()});
+addEventListener('claude:export',e=>e.detail.setRows('#jours',D.flatMap(d=>d.x.map(x=>({Date:d.l,Moment:SLOT[x.s],Fait:fait(d.d,x.i)?'oui':'non',Action:x.t,Lieu:x.w||'',Réponses:(x.q||[]).map(q=>q[0]).concat((x.c||[]).map(c=>c[0]==='a'?'libre':c[0]==='i'?c[1]:`${c[0]==='p'?'Tél. ':''}Choix ${c[1]} : ${c[2]}`)).join(' / '),Gains:(x.g||[]).map(g=>g[1]).join(', '),Note:x.n||''})))));
+// ---- Ma partie : où en est la personne, quoi rattraper, quoi faire
+// Rangée dans etat.partie sous forme d'un texte JSON, donc sauvegardée comme les cases.
+const ST=['Connaissance','Courage','Dextérité','Gentillesse','Charme'];
+// code, nom, arcane, moment (0 journée, 1 soir), jours habituels (0 = dimanche), rang où la main passe à l'histoire
+const CF=[['Pri','Makoto','Prêtresse',0,[2,4,6,0]],['Ems','Haru','Impératrice',0,[1,2,3,4,5]],['Emp','Yusuke','Empereur',0,[1,2,5,0]],['Hie','Sojiro','Hiérophante',1,[1,2,4]],['Lov','Ann','Amoureux',0,[2,3,5,0]],['Cha','Ryuji','Chariot',0,[2,3,5,6]],['Jus','Akechi','Justice',1,[3,6]],['Her','Futaba','Ermite',0,[3,4,6,0]],['For','Chihaya','Fortune',1,[2,4,6]],['Str','Caroline et Justine','Force',1,[]],['Han','Iwai','Pendu',1,[5,6,0]],['Dea','Takemi','Mort',0,[0,1,2,3,4,5,6]],['Tem','Kawakami','Tempérance',1,[5,6]],['Dev','Ohya','Diable',1,[1,2,4,5]],['Tow','Shinya','Tour',0,[1,2,4,6]],['Sta','Hifumi','Étoile',1,[1,3,6]],['Moo','Mishima','Lune',1,[0,1,2,3,4,5,6]],['Sun','Yoshida','Soleil',1,[0]],['Fai','Kasumi','Foi',0,[3,4]],['Cou','Maruki','Conseiller',0,[1,5]]];
+const FIN={Sun:['11/13',10],Cou:['11/18',9],Jus:['11/20',8],Fai:['12/23',5]};
+const FUS=['Jack Frost avec Mabufu : Jack Frost l\'apprend au niveau 12','Ame-no-Uzume avec Frei : Inugami (Frei) × Angel','Flauros avec Tarukaja : Berith × Eligor (Tarukaja) × Orobas','Phoenix avec Counter : Yaksini (Counter) × Kelpie','Setanta avec Rakukaja : Lamia (Rakukaja) × Silky','Neko Shogun avec Dekaja : Kodama × Sudama (Dekaja) × Anzu','Lachesis avec Tetraja : Anubis (Tetraja) × Tam Lin','Hecatoncheires avec Masukunda : Belphegor (Masukunda) × Isis','Bugs avec Samarecarm : Pixie × Pisaca × Hariti (Samarecarm, niveau 41)','Seth avec High Counter : Isis (High Counter) × Anubis × Thoth × Horus'];
+// stat, moments, texte, lieu, condition(jour)
+const MONTER=[['Connaissance',1,'Étudier','Leblanc, table du milieu',(d,p)=>p?'mieux ce soir, il pleut':''],['Connaissance',0,'Étudier à la bibliothèque','Lycée Shujin, jours de cours seulement',null,'cours'],['Connaissance',0,'Étudier au diner','Shibuya, Central Street'],['Courage',1,'Bains publics','Yongen-Jaya',()=>'bonus de Courage grâce à la pluie','pluie'],['Courage',1,'Regarder un DVD de Courage (The X Folders, puis The Running Dead dès juin)','Ta chambre'],['Courage',0,'Commander un Surprise Sando','Shibuya, diner de Central Street'],['Dextérité',1,'Job au beef bowl','Shibuya, Central Street'],['Dextérité',0,'Fabriquer des outils','Ta chambre, bureau'],['Gentillesse',0,'Job chez la fleuriste (Charme niveau 2)','Shibuya, galerie souterraine',(d)=>[3,6].includes(sem(d))?'bonus possible aujourd\'hui':''],['Gentillesse',1,'Nettoyer le Leblanc, et nourrir la plante de ta chambre','Leblanc'],['Charme',1,'Bains publics','Yongen-Jaya',(d)=>sem(d)===0?'bonus du dimanche':''],['Charme',0,'Job à la supérette Triple Seven','Shibuya, Central Street',(d)=>d.d.endsWith('7')?'bonus aujourd\'hui':'']];
+const J7=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+function sem(d){return J7.indexOf(d.l.split(' ')[0])}
+let P=null,edite=false,br=null;
+function partieLire(){try{const t=etat.partie?.[0];const v=t?JSON.parse(t):null;P=v&&v.rg&&v.st&&D.some(d=>d.d===v.d)?v:null}catch{P=null}}
+function partieGarder(){garder('partie',[JSON.stringify(P)])}
+function leJour(){return D.find(d=>d.d===P.d)}
+const idx=d=>D.findIndex(x=>x.d===d);
+const etapes=c=>{const o=[];D.forEach((d,n)=>{for(const x of d.x)if(x.cf===c&&montre(x))o.push({x,d,n})});return o};
+const attendu=(c,n)=>{let r=0;for(const e of etapes(c))if(e.n<n)r=Math.max(r,Math.floor(e.x.rk));return r};
+const statAttendue=(s,n)=>{let r=1;for(let i=0;i<n;i++)for(const x of D[i].x)for(const g of x.g||[])if(g[0]==='l'&&g[1].startsWith(s+' niveau'))r=Math.max(r,+g[1].match(/\d/)[0]);return r};
+const mod=n=>({d:D[n].d,st:Object.fromEntries(ST.map(s=>[s,statAttendue(s,n)])),rg:Object.fromEntries(CF.map(f=>[f[0],f[0]==='Str'?0:attendu(f[0],n)])),avant:true});
+function rangDepuis(d,i,ok){if(!P)return;const x=D.find(y=>y.d===d).x.find(y=>y.i===i);if(!x||!x.cf||!(x.cf in P.rg)||x.rk!==Math.floor(x.rk))return;const r=P.rg[x.cf],n=Math.min(x.rk,11);if(ok&&n>r)P.rg[x.cf]=n;else if(!ok&&r===n)P.rg[x.cf]=n-1;else return;partieGarder()}
+const pluie=(d,s)=>(d.r||[]).includes(s?'s':'j');
+// Le confident est-il là ce jour n ? D'après le calendrier de la source, le guide lui-même, ou ses jours habituels s'il n'est pas encore débloqué
+function present(f,n,r){const d=D[n],s=f[3];if(d.x.some(x=>x.cf===f[0]&&!x.auto&&(x.s==='s')===!!s))return true;if((d.av[s]||[]).some(a=>a.replace('?','')===f[0]))return true;
+ return r===0&&libre(d,s)&&n>=(etapes(f[0])[0]?.n??999)&&f[4].includes(sem(d))&&!(['Ems','Her','For','Sun'].includes(f[0])&&pluie(d,s))}
+const libre=(d,s)=>(d.av[s]||[]).length>0||d.x.some(x=>!x.auto&&!x.info&&x.k!=='q'&&(s?x.s==='s':x.s==='j'));
+const dateReq=r=>{const m=r.match(/^À partir du (\d+)\/(\d+)$/);return m?idx(`${+m[2]}/${m[1].padStart(2,'0')}`):-1};
+// Étapes à faire pour passer du rang r au suivant
+const suite=(c,r)=>{const e=etapes(c),k=e.filter(o=>o.x.rk>r&&o.x.rk<=r+1);return k.filter((o,i)=>o.x.rk!==r+.5||c!=='Jus')};
+const plafond=(f,n)=>f[0]==='Str'?10:f[0]==='Jus'?8:f[0]==='Cou'?9:f[0]==='Fai'&&n<idx('1/13')?5:n>=idx('1/13')&&etapes(f[0]).some(o=>o.x.rk===11)&&f[0]!=='Fai'?11:10;
+const freins=(es,n,f)=>{const o=[];for(const {x} of es)for(const r of x.req||[]){const m=r.match(/^(Connaissance|Courage|Dextérité|Gentillesse|Charme) niveau (\d)$/);if(m){if(P.st[m[1]]<+m[2])o.push({t:`Il te faut ${m[1]} niveau ${m[2]} (tu es au niveau ${P.st[m[1]]})`,st:m[1]})}
+ else{const q=dateReq(r);if(q>=0){if(q>n)o.push({t:'Possible à partir du '+r.slice(12)})}else if(/^Ne marche pas/.test(r)){if(pluie(D[n],f[3]))o.push({t:'Il pleut, reviens un autre jour'})}else{const w=r.match(/^(.+) \((.+)\) au rang (\d+)$/),g=w&&CF.find(y=>y[1]===w[1]);if(g&&P.rg[g[0]]<+w[3])o.push({t:'D\'abord : '+r})}}}return o};
+const verifs=es=>[...new Set(es.flatMap(o=>(o.x.req||[]).filter(r=>/^(Requête terminée|\d+ requête|Palais|2 jours|Avoir|Terminer|Entrer)/.test(r))))];
+function dossier(f,n){const c=f[0],r=P.rg[c],cap=plafond(f,n),g=c==='Str'?0:attendu(c,n),es=r<cap?suite(c,r):[];
+ const fin=FIN[c]&&r<FIN[c][1]&&n<idx(FIN[c][0])?FIN[c]:null,but=fin?fin[1]:Math.max(cap,Math.min(10,cap)),lim=fin?idx(fin[0]):idx(n>idx('12/22')?'2/01':'12/22')+1;
+ const besoin=new Set(etapes(c).filter(o=>o.x.rk>r&&o.x.rk<=but&&!o.x.auto&&!String(o.x.t).includes('avant')).map(o=>o.x.rk)).size;
+ let jours=[];for(let i=n;i<lim;i++)if(present(f,i,r)&&!(i>n&&!libre(D[i],f[3])))jours.push(i);
+ const cr=c==='Dea'||c==='Moo'?Math.ceil(jours.length/4):jours.length;
+ const auto=es.length>0&&es.every(o=>o.x.auto);
+ return {f,c,r,g,cap,es,fin,besoin,creneaux:cr,jours,auto,retard:Math.max(0,g-r),fr:freins(es,n,f),tendu:fin&&besoin>cr}}
+const score=o=>(o.fin?60*Math.min(1.5,o.besoin/Math.max(1,o.creneaux))+(o.creneaux<o.besoin+3?40:0):0)+o.retard*8+(o.jours.length<8?6:0)+(o.duJour?5:0);
+const court=n=>{const [a,b,m]=D[n].l.split(' ');return `${a} ${b} ${m}`};
+const etapesHtml=o=>o.c==='Str'?`<p class="et">Pas besoin d'y passer une journée. Prochaine fusion à montrer aux jumelles : <b>${E(FUS[o.r]||'')}</b>. Les compétences entre parenthèses doivent être transmises à la fusion.</p>`:o.es.map(e=>`<div class="et"><p><b>${E(e.x.t)}</b>${e.x.rom?` <span class="tag r">${e.x.rom==='r'?'Romance':'Amitié'}</span>`:''}</p><p class="ou">${E(e.x.w)}</p>${verifs([e]).length?`<p class="note"><b>À vérifier</b> ${verifs([e]).map(E).join(' ; ')}</p>`:''}${e.x.c?dlg(e.x.c):''}${e.x.p?`<p class="pts">Si le rang ne monte pas, il te manque des points : repasse du temps ensemble, ou utilise la voyance d'affinité de Chihaya (à partir de son rang 5).</p>`:''}</div>`).join('');
+const carte=(o,n,ouvert)=>{const pro=o.jours.filter(i=>i>n).slice(0,3).map(court);
+ return `<div class="pr"><div class="h"><strong>${E(o.f[1])}</strong><span class="tag">${E(o.f[2])}</span><span>rang ${o.r} vers ${o.r+1}</span><button class="bt b gg" type="button" data-plus="${o.c}">Rang ${o.r+1} fait</button></div>
+ ${o.fin?`<p class="${o.tendu?'al':''}">${o.tendu?`Trop juste : ${o.besoin} étapes pour ${o.creneaux} créneaux avant le ${jm(o.fin[0])}. Prends-le à chaque fois qu'il est là.`:`Rang ${o.fin[1]} à atteindre avant le ${jm(o.fin[0])} : ${o.besoin} étape${o.besoin>1?'s':''}, ${o.creneaux} créneau${o.creneaux>1?'x':''} possible${o.creneaux>1?'s':''}.`}</p>`:''}
+ ${o.retard?`<p>${o.retard} rang${o.retard>1?'s':''} de retard sur le guide.</p>`:''}
+ ${o.fr.map(x=>`<p class="al">${E(x.t)}.</p>`).join('')}
+ ${o.c!=='Str'&&!ouvert?`<p class="note">${pro.length?'Prochaines dates : '+pro.join(', ')+'.':'Plus aucune date connue dans le calendrier.'}</p>`:''}
+ <details><summary>${o.c==='Str'?'Voir la fusion':'Lieu et réponses à choisir'}</summary>${etapesHtml(o)}</details></div>`};
+const jm=d=>D[idx(d)].l.split(' ').slice(1).join(' ');
+function formulaire(){const m=br.d.split('/')[0],n=idx(br.d),pas=(k,c,v,max)=>`<span class="pas"><button type="button" data-pas="${k}" data-c="${c}" data-v="-1" aria-label="Moins"${v<=(k==='st'?1:0)?' disabled':''}>−</button><output>${v}</output><button type="button" data-pas="${k}" data-c="${c}" data-v="1" aria-label="Plus"${v>=max?' disabled':''}>+</button></span>`;
+ return `<h2>Où en es-tu ?</h2><p class="intro">Choisis ta date dans le jeu. ${P?'Puis corrige ce qui a changé depuis.':'Les niveaux se remplissent comme si tu avais suivi le guide : corrige ceux qui sont différents.'}</p>
+ <div class="ch"><label for="fm">Mois<select id="fm">${MOIS.map(x=>`<option value="${x[0]}"${x[0]===m?' selected':''}>${x[2]}</option>`).join('')}</select></label><label for="fj">Jour<select id="fj">${duMois(m).map(d=>`<option value="${d.d}"${d.d===br.d?' selected':''}>${d.l.split(' ').slice(0,2).join(' ')}</option>`).join('')}</select></label><button class="bt b" type="button" data-a="remplir">Remettre les niveaux du guide</button><button class="bt b" type="button" data-a="zero">Tout mettre à zéro</button></div>
+ <h3>Tes stats (niveau 1 à 5)</h3><div class="niv">${ST.map(s=>`<div><span>${s}<small>guide : ${statAttendue(s,n)}</small></span>${pas('st',s,br.st[s],5)}</div>`).join('')}</div>
+ <h3>Tes confidents (rang 0 si pas encore rencontré)</h3><div class="niv">${CF.map(f=>`<div><span>${E(f[1])}<small>${f[2]}, ${f[0]==='Str'?'hors calendrier':'guide : '+attendu(f[0],n)}</small></span>${pas('rg',f[0],br.rg[f[0]],n>=idx('1/13')||br.rg[f[0]]>10?11:10)}</div>`).join('')}</div>
+ <p class="intro">Igor, Morgana et Sae montent tout seuls avec l'histoire.</p>
+ <div class="outils" style="border:0"><label for="fa"><input type="checkbox" id="fa"${br.avant?' checked':''}> Cocher tout ce qui précède cette date (achats, livres, Palais, requêtes)</label></div>
+ <button class="bt" type="button" data-a="valider">Voir ce que je dois faire</button>${P?' <button class="bt b" type="button" data-a="annuler">Annuler</button>':''}`}
+function plan(){const n=idx(P.d),d=D[n],tous=CF.map(f=>{const o=dossier(f,n);o.duJour=d.x.some(x=>x.cf===f[0]);return o}).filter(o=>o.r<o.cap&&!o.auto&&(o.es.length||o.c==='Str'));
+ tous.sort((a,b)=>score(b)-score(a));
+ const retard=tous.filter(o=>o.retard||o.tendu),reste=ST.map(s=>[s,P.st[s],statAttendue(s,n)]);
+ const bloque=new Map();for(const o of tous)if(n>=(o.es[0]?.n??999)||o.retard)for(const x of o.fr)if(x.st)bloque.set(x.st,[...(bloque.get(x.st)||[]),o.f[1]]);
+ const statsV=reste.filter(([s,a,g])=>a<5&&(a<g||bloque.has(s))).sort((a,b)=>(bloque.has(b[0])-bloque.has(a[0]))||(b[2]-b[1])-(a[2]-a[1]));
+ const sPrio=statsV.length?statsV:reste.filter(x=>x[1]<5).sort((a,b)=>a[1]-b[1]).slice(0,2);
+ const moment=s=>{if(!libre(d,s))return `<p>Pas de temps libre à ce moment, l'histoire prend la main.</p>`;
+  const ok=tous.filter(o=>o.f[3]===s&&o.c!=='Str'&&!o.fr.length&&present(o.f,n,o.r)),top=ok.slice(0,3),autres=ok.slice(3);
+  const cours=!(sem(d)===0||/juillet|août/.test(d.l)&&(d.d.startsWith('8/')||+d.d.split('/')[1]>=24));
+  const act=sPrio.flatMap(([st])=>MONTER.filter(m=>m[0]===st&&m[1]===s&&!(m[5]==='pluie'&&!pluie(d,s))&&!(m[5]==='cours'&&!cours)).slice(0,2).map(m=>{const b=m[4]?m[4](d,pluie(d,s)):'';return `<li><b>${m[0]}</b> : ${E(m[2])}. ${E(m[3])}${b?' ('+E(b)+')':''}</li>`}));
+  return (top.map(o=>carte(o,n,true)).join('')||'<p>Aucun confident à faire monter à ce moment.</p>')+(autres.length?`<p class="note" style="padding-top:8px"><b>Aussi disponibles</b> ${autres.map(o=>E(o.f[1])+' (rang '+o.r+')').join(', ')}</p>`:'')+(act.length?`<p class="note" style="padding-top:10px"><b>Sinon, monte tes stats</b></p><ul class="req">${act.join('')}</ul>`:'')};
+ // Passé cette date, l'histoire a forcément dépassé le Palais
+ const passe=x=>n>idx(Object.entries({'5/02':'Château','6/05':'Musée','7/09':'Banque','8/21':'Pyramide','10/11':'Spatioport','11/20':'Casino','12/18':'Paquebot','2/02':'Laboratoire'}).find(q=>x.t.includes(q[1]))[0]);
+ const pal=D.slice(0,n+1).flatMap(y=>y.x.filter(x=>/^Palais/.test(x.t)&&/vole le trésor/.test(x.t)&&!fait(y.d,x.i)&&idx(y.d)<n&&!passe(x)).map(x=>({y,x})));
+ const suivant=D.slice(n).flatMap(y=>y.x.filter(x=>/^Palais/.test(x.t)&&/vole le trésor/.test(x.t)&&!fait(y.d,x.i)).map(x=>({y,x})))[0];
+ const manque=D.slice(0,n).flatMap(y=>y.x.filter(x=>x.k==='x'&&!fait(y.d,x.i)&&/^(Lis «|Mémento|Achète le livre|Billard|Répare|Achète le lecteur|Achète la console|Regarde le DVD|Joue à|Prends la carte)/.test(x.t)).map(x=>({y,x})));
+ const faitsJour=d.x.filter(x=>!x.info&&x.cf&&statut(x));
+ const av=tous.filter(o=>o.r>o.g&&o.c!=='Str').length;
+ return `<div class="bilan"><div>Tu en es au<b>${E(d.l)}</b></div><div>En retard<b>${retard.length} confident${retard.length>1?'s':''}</b></div><div>En avance<b>${av}</b></div><div class="act"><button class="bt" type="button" data-a="suivant">Jour suivant</button><button class="bt b" type="button" data-a="modifier">Modifier mes niveaux</button></div></div>
+ ${pal.length?`<section><h2>Palais à finir en premier</h2>${pal.map(o=>`<p class="al">${E(o.x.t)}</p>`).join('')}<p>Le guide l'avait déjà terminé. Fais-le avant tout le reste, puis coche-le.</p></section>`:''}
+ <section><h2>Aujourd'hui, je te propose</h2><p class="intro">Classé par urgence, selon tes niveaux et qui est disponible. Une seule activité par moment.</p>
+ <h3>En journée${pluie(d,0)?'<span class="pluie">Pluie</span>':''}</h3>${moment(0)}<h3 style="margin-top:22px">Le soir${pluie(d,1)?'<span class="pluie">Pluie</span>':''}</h3>${moment(1)}
+ <p style="margin-top:14px">${faitsJour.length?`Dans la journée prévue par le guide, ${faitsJour.map(x=>E(x.t.split(' :')[0])).join(', ')} ne colle${faitsJour.length>1?'nt':''} pas à tes rangs. `:''}<button class="lien" type="button" data-jv="${d.d}">Voir la journée du guide</button>${suivant?`. Prochain Palais : ${E(suivant.x.t.split(' :')[0])}, le guide le finit le ${jm(suivant.y.d)}.`:''}</p></section>
+ <section><h2>Confidents à rattraper</h2>${retard.length?retard.map(o=>carte(o,n)).join(''):'<p>Aucun retard, tu es au niveau du guide ou devant.</p>'}</section>
+ ${statsV.length?`<section><h2>Stats à monter</h2>${statsV.map(([s,a,g])=>`<div class="pr"><div class="h"><strong>${s}</strong><span>niveau ${a}${a<g?', le guide est à '+g:''}</span><button class="bt b gg" type="button" data-st="${s}">Niveau ${a+1} atteint</button></div>${bloque.has(s)?`<p class="al">Bloque ${bloque.get(s).map(E).join(', ')}.</p>`:''}<ul class="req">${MONTER.filter(m=>m[0]===s).map(m=>`<li>${m[1]?'Soir':'Journée'} : ${E(m[2])}. ${E(m[3])}${m[5]==='pluie'?' (les soirs de pluie)':''}</li>`).join('')}</ul></div>`).join('')}</section>`:''}
+ <section><h2>Caroline et Justine</h2>${P.rg.Str<10?(n>=idx('5/18')?carte(tous.find(o=>o.c==='Str'),n):'<p>Elles se débloquent à partir du 18 mai, dans la Chambre de velours.</p>'):'<p>Rang 10 atteint.</p>'}</section>
+ ${manque.length?`<section><h2>Pas encore coché</h2><p class="intro">Des achats, lectures et requêtes que le guide avait faits avant ta date et qui servent encore.</p>${manque.slice(0,15).map(o=>`<div class="t"><input type="checkbox" id="m-${o.x.i}" data-md="${o.y.d}" data-mi="${o.x.i}"><div><label for="m-${o.x.i}">${E(o.x.t)}</label><p class="ou">${E(o.x.w)}</p></div></div>`).join('')}${manque.length>15?`<p class="note">Et ${manque.length-15} autres, visibles dans le calendrier.</p>`:''}</section>`:''}`}
+function partieRendre(){if(!pret)return;const z=$('#partie');if(!P||edite){if(!br){const b=lire('p5r-brouillon',null);br=b&&b.rg&&b.st&&idx(b.d)>=0?b:P?JSON.parse(JSON.stringify(P)):mod(Math.max(0,idx((premier()||D[0]).d)))}z.innerHTML=formulaire()}else z.innerHTML=plan()}
+const brouillon=()=>{ecrire('p5r-brouillon',br);const f=document.activeElement,k=f?.dataset?.pas?[f.dataset.pas,f.dataset.c,f.dataset.v]:null,id=f?.id;partieRendre();const e=k?[...document.querySelectorAll('[data-pas]')].find(b=>b.dataset.pas===k[0]&&b.dataset.c===k[1]&&b.dataset.v===k[2]):id&&document.getElementById(id);if(e)e.focus({preventScroll:true})};
+const jourSuivant=n=>{for(let i=n+1;i<D.length;i++)if(libre(D[i],0)||libre(D[i],1)||D[i].x.length)return i;return n};
+$('#partie').addEventListener('change',e=>{const t=e.target;
+ if(t.id==='fm'||t.id==='fj'){const d=t.id==='fm'?duMois(t.value)[0].d:t.value;if(P)br.d=d;else br=mod(idx(d));br.avant=true;brouillon()}
+ if(t.id==='fa'){br.avant=t.checked;ecrire('p5r-brouillon',br)}
+ if(t.dataset.mi){const l=(etat[cle(t.dataset.md)]||[]).filter(i=>i!==t.dataset.mi);if(t.checked)l.push(t.dataset.mi);noter(t.dataset.md,l);t.closest('.t').classList.toggle('ok',t.checked);tete()}});
+$('#partie').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;
+ if(s.pas){br[s.pas][s.c]+=+s.v;brouillon();return}
+ if(s.jv){aller(s.jv);return}
+ if(s.plus){const r=++P.rg[s.plus];for(const o of etapes(s.plus))if(o.x.rk<=r&&!fait(o.d.d,o.x.i))noter(o.d.d,[...(etat[cle(o.d.d)]||[]),o.x.i]);partieGarder();rendre();partieRendre();return}
+ if(s.st){P.st[s.st]=Math.min(5,P.st[s.st]+1);partieGarder();partieRendre();return}
+ const a=s.a;
+ if(a==='remplir'){const v=br.avant;br=mod(idx(br.d));br.avant=v;brouillon()}
+ if(a==='zero'){for(const k in br.st)br.st[k]=1;for(const k in br.rg)br.rg[k]=0;brouillon()}
+ if(a==='modifier'){edite=true;br={...JSON.parse(JSON.stringify(P)),avant:false};partieRendre();scrollTo(0,0)}
+ if(a==='annuler'){edite=false;br=null;ecrire('p5r-brouillon',null);partieRendre()}
+ if(a==='suivant'){P.d=D[jourSuivant(idx(P.d))].d;partieGarder();rendre();partieRendre();scrollTo(0,0)}
+ if(a==='valider'){const v=br.avant,n=idx(br.d);P={d:br.d,st:br.st,rg:br.rg};partieGarder();edite=false;br=null;ecrire('p5r-brouillon',null);
+  for(let i=0;i<n;i++){const d=D[i];if(!d.x.length)continue;const l=new Set(etat[cle(d.d)]||[]),av=l.size;let ch=false;for(const x of d.x){if(x.info)continue;if(x.cf&&x.cf in P.rg){const ok=x.auto||x.rk<=P.rg[x.cf];if(ok!==l.has(x.i)&&montre(x)){ok?l.add(x.i):l.delete(x.i);ch=true}}else if(v&&!l.has(x.i)){l.add(x.i);ch=true}}if(ch)noter(d.d,[...l])}
+  mois=P.d.split('/')[0];rendre();partieRendre();scrollTo(0,0)}});
+
+vue();
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;pret=true;partieLire();const p=P?leJour():premier();if(!location.hash&&p)mois=p.d.split('/')[0];vue();rendre()}).catch(()=>{$('#info').textContent='Le guide n\'a pas pu se charger. Recharge la page.';$('#go').innerHTML='<span>Erreur</span><b>Recharge la page</b>'});
+(async()=>{try{const u=await window.claude?.use('user'),db=await window.claude?.use('db');if(!u||!db)return;const id=await u.id();if(!id)return;const col=db.collection('data/users/'+id);let premierLu=false;
+ col.onSnapshot(s=>{if(!premierLu&&s.metadata?.fromCache)return;let ch=false;for(const x of s.docs){const f=x.data()?.f;if(!Array.isArray(f)||sale[x.id])continue;if(JSON.stringify(etat[x.id]||[])!==JSON.stringify(f)){etat[x.id]=[...f];ch=true}}
+  if(!premierLu){premierLu=true;dbc=col;for(const k of Object.keys(etat))if(!sale[k]&&etat[k].length&&!s.docs.some(x=>x.id===k))sale[k]='init';pousser()}
+  if(ch){ecrire('p5r-coches',etat);if(!sale.partie)partieLire();if(pret){const y=scrollY;vue();rendre();scrollTo(0,y)}}},()=>{})}catch{}})();
+}
+</script></body></html>
